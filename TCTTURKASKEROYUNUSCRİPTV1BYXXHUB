@@ -1,0 +1,148 @@
+local Rayfield = loadstring(game:HttpGet("https://sirius.menu/rayfield"))()
+
+local Window = Rayfield:CreateWindow({
+   Name = "TCT TÜRK ASKER OYUNU SCRİPT BY XXXHUB 🇹🇷  VERSİYON V1",
+   LoadingTitle = "XXXHUB 🇹🇷 Yükleniyor...",
+   LoadingSubtitle = "Bekleyiniz...",
+   ConfigurationSaving = {
+      Enabled = false,
+      FolderName = nil,
+      FileName = "TCTConfig"
+   },
+   Discord = {
+      Enabled = false,
+      Invite = "",
+      RememberJoins = false
+   },
+   KeySystem = false,
+   KeySettings = {
+      Title = "XXXHUB Key",
+      Subtitle = "Key Sistem Aktif",
+      Note = "discord.gg/xxxhub",
+      FileName = "KeyHub",
+      SaveKey = true,
+      GrabKeyFromSite = false,
+      Key = {"XXXHUB2025"}
+   }
+})
+
+local Tab1 = Window:CreateTab("Oyuncu ⚔️", 4483362458)
+local Tab2 = Window:CreateTab("Team changer ⚔️", 4483362458)
+local Tab3 = Window:CreateTab("Expo ⚔️", 4483362458)Tab2:CreateButton({
+    Name = "Dkk",
+    Callback = function()
+        workspace.RemoteEvents.DKK:FireServer()
+    end
+})
+
+Tab2:CreateButton({
+    Name = "JGK",
+    Callback = function()
+        workspace.RemoteEvents.JGK:FireServer()
+    end
+})
+
+Tab2:CreateButton({
+    Name = "KK",
+    Callback = function()
+        workspace.RemoteEvents.KKK:FireServer()
+    end
+})
+
+Tab2:CreateButton({
+    Name = "HKK",
+    Callback = function()
+        workspace.RemoteEvents.HKK:FireServer()
+    end
+})
+
+Tab2:CreateButton({
+    Name = "OKK",
+    Callback = function()
+        workspace.RemoteEvents.OKK:FireServer()
+    end
+})
+
+Tab2:CreateButton({
+    Name = "ASİZ",
+    Callback = function()
+        workspace.RemoteEvents.ASIZ:FireServer()
+    end
+})Tab2:CreateButton({
+    Name = "ÖZEL TEAM",
+    Callback = function()
+        workspace.RemoteEvents.GBK:FireServer()
+    end
+})Tab3:CreateButton({
+    Name = "beta ac6 gibi şarkı açma",
+    Callback = function()
+        -- Ana ses oynatıcı Remote
+        workspace.BMC.AC6_FE_Sounds:FireServer("76074204539378")
+
+        -- Ek görsel efekt remotes (örnek olarak fire edilir)
+        local SmokeRemote = workspace:FindFirstChild("Model")
+            and workspace.Model:FindFirstChild("ZIRHI")
+            and workspace.Model.ZIRHI:FindFirstChild("Empty Car")
+            and workspace.Model.ZIRHI["Empty Car"]:FindFirstChild("Smoke_FE")
+
+        if SmokeRemote and SmokeRemote:IsA("RemoteEvent") then
+            SmokeRemote:FireServer()
+        end
+
+        local ShipRemote = workspace:FindFirstChild("Model")
+            and workspace.Model:FindFirstChild("Model")
+            and workspace.Model.Model:FindFirstChild("Model")
+            and workspace.Model.Model.Model:FindFirstChild("Model")
+            and workspace.Model.Model.Model.Model:FindFirstChild("Ship")
+            and workspace.Model.Model.Model.Model.Ship:FindFirstChild("Body")
+            and workspace.Model.Model.Model.Model.Ship.Body:FindFirstChild("Main_Model")
+            and workspace.Model.Model.Model.Model.Ship.Body.Main_Model:FindFirstChild("RemoteEvents")
+            and workspace.Model.Model.Model.Model.Ship.Body.Main_Model.RemoteEvents:FindFirstChild("ToggleSound")
+
+        if ShipRemote and ShipRemote:IsA("RemoteEvent") then
+            ShipRemote:FireServer()
+        end
+    end
+})Tab3:CreateButton({
+    Name = "Ac6 şarkı açma",
+    Callback = function()
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-FE-Ac6-Music-Vulnerability-25536"))()
+    end
+})Tab1:CreateButton({
+    Name = "Esp all",
+    Callback = function()
+        for _, player in pairs(game.Players:GetPlayers()) do
+            if player ~= game.Players.LocalPlayer and player.Character and player.Character:FindFirstChild("HumanoidRootPart") then
+                local box = Instance.new("BoxHandleAdornment")
+                box.Adornee = player.Character.HumanoidRootPart
+                box.Size = Vector3.new(4, 6, 4)
+                box.Color3 = Color3.fromRGB(255, 0, 0)
+                box.AlwaysOnTop = true
+                box.ZIndex = 5
+                box.Transparency = 0.2
+                box.Parent = player.Character.HumanoidRootPart
+            end
+        end
+    end
+})
+
+Tab1:CreateButton({
+    Name = "hız artırma",
+    Callback = function()
+        game.Players.LocalPlayer.Character.Humanoid.WalkSpeed = 80
+    end
+})
+
+Tab1:CreateButton({
+    Name = "Hitbox all",
+    Callback = function()
+        for _, player in pairs(game.Players:GetPlayers()) do
+            if player ~= game.Players.LocalPlayer and player.Character and player.Character:FindFirstChild("HumanoidRootPart") then
+                local part = player.Character:FindFirstChild("HumanoidRootPart")
+                part.Size = Vector3.new(30, 30, 30)
+                part.Transparency = 1
+                part.CanCollide = false
+            end
+        end
+    end
+})
